@@ -1,0 +1,15 @@
+# Compiled binaries
+*.exe
+*.out
+*.o
+
+# Generated reports (program output, not source)
+Laporan_Gaji.txt
+gaji.txt
+
+# Editor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
